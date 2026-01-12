@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>du.dev</title>
+    <style>
+        body {
+            background-color: #1e1e1e;
+            color: #00ff00;
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            text-align: left;
+        }
+        .cursor {
+            display: inline-block;
+            width: 10px;
+            height: 20px;
+            background-color: #00ff00;
+            animation: blink 1s step-end infinite;
+        }
+        a {
+            color: #fff;
+            text-decoration: none;
+            border-bottom: 1px dashed #555;
+            margin-right: 15px;
+        }
+        a:hover {
+            color: #00ff00;
+            border-bottom: 1px solid #00ff00;
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p>> whoami</p>
+        <h1>Hi, I'm Du.</h1>
+        <p>> current_status</p>
+        <p>Building things with AI & NLP.</p>
+        <br>
+        <p>> contact</p>
+        <p>
+            <a href="mailto:me@du.dev">Email</a>
+            <a href="https://github.com/sonnedu" target="_blank">GitHub</a>
+        </p>
+        <span class="cursor"></span>
+    </div>
+</body>
+</html>
