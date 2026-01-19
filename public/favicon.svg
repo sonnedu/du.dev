@@ -7,5 +7,5 @@
       <feDropShadow dx="1" dy="1" stdDeviation="1" flood-color="#000000" flood-opacity="0.5"/>
     </filter>
   </defs>
-  <text x="16" y="26" font-family="'Comfortaa', cursive" font-size="24" font-weight="700" fill="#00ff00" text-anchor="middle" filter="url(#shadow)">D</text>
+  <text x="16" y="26" font-family="'Comfortaa', cursive" font-size="24" font-weight="700" fill="#000000" text-anchor="middle" filter="url(#shadow)">D</text>
 </svg>
