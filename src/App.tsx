@@ -9,8 +9,8 @@ function App() {
       <p className="response">Building things with AI &amp; AGI. 🤖</p>
       <p>&gt; projects</p>
       <p className="response">
-        <a href="https://demo.nav.du.dev" target="_blank" rel="noopener noreferrer">Nav-Du</a>,{' '}
-        <a href="https://github.com/sonnedu/emoji-du" target="_blank" rel="noopener noreferrer">Emoji-Du</a>
+        <a href="https://nav.du.dev" target="_blank" rel="noopener noreferrer">Nav-Du</a>,{' '}
+        <a href="https://emoji.du.dev" target="_blank" rel="noopener noreferrer">Emoji-Du</a>
       </p>
       <p>&gt; <span className="cursor"></span></p>
     </div>
